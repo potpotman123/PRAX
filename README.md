@@ -1,5 +1,7 @@
 # PRAX research checkpoint | December 22, 2026
 
+**[Read the editable two-page PRAX short pitch](PRAX-pitch.md)** · December 23, 2026
+
 **Working question.** Can ulixacaltamide sustain enough paying patients to justify the valuation even if FDA approves it for essential tremor? The initial short thesis focused on rejection. Early patient responses, Day 56 robustness checks and later regulatory disclosures weakened that argument. A real symptomatic effect, disappointing persistence and a poor return for a short seller on approval can all coexist.
 
 ## Evidence and changes of view
