@@ -48,6 +48,10 @@ These illustrative splits make the judgement explicit. The untreated pool includ
 - [Praxis Investor Day, slide 40](https://www.sec.gov/Archives/edgar/data/1689548/000168954826000091/praxis_investorxdayx2026.htm) reports 36% mean adoption intent across physicians’ ET patients. Different denominator, hypothetical access. It cannot validate 30% of changes.
 - [Grabowski et al. 2021](https://pubmed.ncbi.nlm.nih.gov/34253119/) found 18% average branded unit share one year after generic entry for higher-sales products in 2017–19. This informs the cliff. Exact year, within-year timing and long tail are scenarios.
 
+## Source of the adoption ramp
+
+The six ramp factors are analyst judgement. [Earlier comparator work](Ulixa-model-assumptions.md#how-much-of-the-market-can-ulixa-win) used Nuplazid to inform an earlier mature share of 15%. The current 30% comes from the history mix above. Ingrezza total prescriptions including refills served as a volume check only. Year-three volume as a fraction of year six was 132,700 / 262,900 = 50.5% for Ingrezza and 24.58 / 43.84 = 56.1% in the revised Ulixa model. Neither comparison measures physician choice among eligible ET decisions. Keep the ramp labelled as assumed.
+
 ## Calculation
 
 US population in thousands = 342471 × 1.008^(year − 2026). Diagnosed = population × 2.6% × (20% + 0.25 percentage points annually from 2026). Split 26/39/35%. Ramp physician choice to 25/60/80/90/95/100% of mature share in 2027–32 and hold. No pre-LOE erosion assumed.
