@@ -1,0 +1,57 @@
+# US Ulixa adoption | 25 December 2026
+
+Conditional on launch in 2027. This supersedes the commercial curve in [earlier research](Ulixa-model-assumptions.md). The earlier document retains the empirical work on the funnel and switching. No probability of regulatory success is embedded.
+
+[Excel layout](Ulixa-Excel-rows.csv) · [Annual data](Ulixa-adoption.csv) · [Recalculate with Python 3](ulixa_adoption.py)
+
+In the Excel layout, format rows 2–9 as percentages. Rows 4–6 are physician choice before generic substitution. Multiply rows 7–9 by the corresponding segment populations in thousands to reproduce rows 10–12. Row 13 sums the three. Multiply row 13 by annual net price in dollars and divide by 1,000 for US sales in millions. Paid duration already measures covered months. Applying another access, adherence, persistence or generic haircut would reduce volume twice.
+
+## Treatment history and weighting
+
+Weights refer to switches or add-ons among inadequately controlled or intolerant patients. Assign the most advanced applicable history once. A combination failure takes precedence over failure of both drugs separately. No observed US cross-tab was found. These are the working hypotheses from the side discussion.
+
+| History | Decision mix | Bear Rx | Base Rx | Bull Rx | Base contribution |
+|---|---:|---:|---:|---:|---:|
+| One first-line drug failed, either propranolol or primidone | 50% | 5% | 15% | 30% | 7.5 pp |
+| Both failed separately | 30% | 20% | 40% | 60% | 12 pp |
+| Combination failed | 10% | 25% | 50% | 70% | 5 pp |
+| Multiple additional therapies failed | 10% | 35% | 60% | 80% | 6 pp |
+| Weighted | 100% | 14.5% | 30.5% | 48% | 30.5 pp |
+
+Use rounded 15% / 30% / 50% scenarios. These are prescription shares, with no probability weights across scenarios. Moving 10 pp of the mix from one failure to both raises base choice by 2.5 pp. More prior failures can also select for patients who respond poorly to any treatment.
+
+| Inadequate segment scenarios | Bear | Base | Bull |
+|---|---:|---:|---:|
+| Annual decision intensity | 35% | 35% | 35% |
+| Prescriber share | 15% | 30% | 50% |
+| Paid conversion | 50% | 70% | 90% |
+| Paid months | 9 | 15 | 24 |
+| Static paid penetration after excluding current users | 1.93% | 8.41% | 23.95% |
+
+The earlier screenshot used 60/75/90% conversion and 12/18/30 months. Its base implied 11.81% before removing active users and 10.56% after. The revised case trims access and duration to reflect payer friction and uncertain persistence. Neither set is observed commercial data.
+
+## Other segments
+
+Use pre-Ulixa status to define mutually exclusive pools. A patient who changes drugs remains attributed to the original source group for the duration of that episode.
+
+| Source group | Annual decisions | Mature Rx choice | Reasoning and sensitivity |
+|---|---:|---:|---|
+| Inadequate | 35% | 30% | Latest worksheet overrides 30% annual decisions in the earlier note. Switch studies include new users across control levels. |
+| Adequate | 2% | 10% | Only switches or additions, excluding simple dose changes. Model 75% with routine substitutions at 5% choice and 25% with emerging tolerability or control problems at 25%. Test 0–20%. |
+| Untreated | 10% | 5% | Model 80% generic-first candidates at 2.5% choice and 20% returning after prior difficulty at 15%. Test 0–15%. |
+
+These illustrative splits make the judgement explicit. The untreated pool includes previous users. Test higher capture if many have exhausted generics. Stable patients seldom switch, but conditional on a change they already have treatment experience. With the same 70% paid conversion and 15 months across segments, 2040 contributions are 50.10k, 1.56k and 3.49k. Zero adoption in both smaller groups removes 9.1% of peak volume.
+
+## Evidence and limits
+
+- [IETF 2026 advisory, Table 3](https://eguideline.guidelinecentral.com/i/1380755-essential-tremor-advisory-2026-update/7) supports alternative first-line agents and combining them after inadequate monotherapy. [US claims, Figure 7](https://pmc.ncbi.nlm.nih.gov/articles/PMC9618517/) document differences by prescriber and established use of both agents. Neither establishes future Ulixa choice.
+- [Praxis Investor Day, slide 40](https://www.sec.gov/Archives/edgar/data/1689548/000168954826000091/praxis_investorxdayx2026.htm) reports 36% mean adoption intent across physicians’ ET patients. Different denominator, hypothetical access. It cannot validate 30% of changes.
+- [Grabowski et al. 2021](https://pubmed.ncbi.nlm.nih.gov/34253119/) found 18% average branded unit share one year after generic entry for higher-sales products in 2017–19. This informs the cliff. Exact year, within-year timing and long tail are scenarios.
+
+## Calculation
+
+US population in thousands = 342471 × 1.008^(year − 2026). Diagnosed = population × 2.6% × (20% + 0.25 percentage points annually from 2026). Split 26/39/35%. Ramp physician choice to 25/60/80/90/95/100% of mature share in 2027–32 and hold. No pre-LOE erosion assumed.
+
+Treat annual decisions as event rates per off-treatment patient-year, spread uniformly. For each segment let a = decision rate × Rx share × paid conversion. Active paid equivalents A change at a × (pool − A) − (12/15) × A per year. Start at zero and carry the ending balance forward. Use the exact time average over each year with a constant annual pool. Restarts allowed, no explicit mortality or migration model. Exponential duration simplifies early attrition. Static penetration = a/(a + 12/15). Growing pools dilute the annual average to 8.24% versus 8.41% static for inadequate control.
+
+Assume mid-2041 generic entry including the user's PTE scenario, not a verified patent date. Apply annual brand retention to all molecule exposure including refills once. For 2041–50 use 75/20/10/7.5/5/4/3/2.5/2/1.5%. Treat post-entry physician choice as molecule choice. No further erosion of molecule demand is assumed.

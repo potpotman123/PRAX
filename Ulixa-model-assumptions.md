@@ -1,5 +1,7 @@
 # Ulixacaltamide in US essential tremor | Model assumptions
 
+**[Current Ulixa adoption model and treatment-history weights](Ulixa-adoption.md)** · [2027–2050 Excel rows](Ulixa-Excel-rows.csv) · Supersedes earlier US adoption assumptions.
+
 25 December 2026 · Working case conditional on approval · [Pitch](PRAX-pitch.md) · [Earlier valuation scenarios](Valuation.md) · [Clinical review](Clinical.md)
 
 **What drives the forecast?** The model estimates how many people start, switch or add an ET drug each year, then applies the branded Ulixa share of each group. Market activity can grow even if the annual probabilities stay flat. Revenue depends on how many months those starts generate paid prescriptions.
