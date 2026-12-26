@@ -67,3 +67,7 @@ No directly measured conditional capture rates identified. The 75/25 and 80/20 s
 ### Stable patients | 26 December 2026
 
 For a decision-time classification, recommend zero direct starts from patients who remain well controlled and tolerant. Count loss of efficacy or new intolerance once in the high-need pool when the treatment decision occurs. Do not add an extra flow to the existing fixed 40% if it already represents that pool. [US Adelphi CO105](https://www.valueinhealthjournal.com/article/S1098-3015%2824%2900308-5/fulltext) reports overlapping reasons in 140 documented first-line stops, 85% efficacy and 42% tolerability. No stable-patient switch rate follows from these data. The existing 2% × 10% in the historical projection represents a start-of-year classification. Removing that term reduces mature gross starts by 2.55% before active-user exclusions, all else equal.
+
+### Untreated mix check | 26 December 2026
+
+[US Adelphi ET DSP 2021, Work and Activity Impairment, Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC12227076/) reports 349 currently prescribed, 39 never and 32 previously prescribed out of 420. Among 71 currently untreated, 45.1% previously prescribed. Using the stock mix as a proxy for starts assumes equal annual initiation and restart rates. Keeping illustrative 2.5% and 15% choice yields (39 × 2.5% + 32 × 15%)/71 = 8.13%. Prior use need not mean failure. At that mix 5% overall requires 8.05% choice on restart if first starts remain at 2.5%. The initial 80/20 split was assumed. Keep 5% labelled a judgement. No forecast change.
