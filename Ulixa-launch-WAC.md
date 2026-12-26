@@ -34,3 +34,9 @@ Ingrezza originally launched as a [40 mg capsule at $5,275 per 30](https://www.s
 Enter 75000 in the first commercial year's annual WAC input. Annual net price = WAC × (1 − GTN deductions). At 33⅓% deductions the net is $50,000. The older placeholder of 50% deductions gives $37,500. That difference is a separate GTN decision. The 70% paid-start conversion already affects volume. Do not multiply the price by it. Apply annual net price to branded paid patient equivalents once. For millions of dollars divide by 1,000 if the volume is in thousands or 1,000,000 if in persons.
 
 Update upon a formal US launch price, label and pack disclosure. No assumption about future price growth, coverage or approval is implied by this WAC estimate.
+
+## Annual WAC growth | 26 December 2026
+
+Use a nominal 2.5% annual increase in 2028–40, then flat brand WAC from assumed 2041 generic entry. An inflation-like modelling choice, with no automatic CPI adjustment. $75,000 × 1.025^13 = $103,388 in 2040. Apply generic displacement in branded volume only. Constant GTN implies equal growth in net price. Validate separately before relying on this for valuation.
+
+[Drug Channels](https://www.drugchannels.net/2026/07/2025-gross-to-net-realities-at-eight.html) reports 3.7% average list growth but 1.8% average net decline for eight large manufacturers in 2025. [CMS Part D calculation](https://www.cms.gov/files/document/medicare-part-d-inflation-rebate-program-initial-guidance.pdf#page=5) compares an AMP-based measure against an inflation-adjusted benchmark. This creates a disincentive for above-inflation increases without directly capping WAC.
