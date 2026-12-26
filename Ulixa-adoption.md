@@ -89,3 +89,13 @@ Model 65% at 3 months as trial proxy, 35% at 12 months as judgement and 60% annu
 ### Annual revenue shortcut | 26 December 2026
 
 [Study 1 release](https://www.sec.gov/Archives/edgar/data/1689548/000168954825000100/prax-20251016.htm) reports 35.6% study discontinuation over 12 weeks. The week 8 endpoint is distinct. For a simple annual alternative to the CSV, assume uniform paid starts and the proposed 65%/35%/60% persistence curve above. For paid starts S, annual paid patient-years from current starts = 0.330 S(t), prior starts = 0.385 S(t−1), older starts = 0.2146 S(t−2) + 0.60 × prior year's older starts contribution. Use zeros before launch. These are calendar-year exposure weights from averaging the survival integral over start dates. The third weight equals 0.35 × (0.4 / −ln(0.6))². Sum gives about 1.25 years per start across all years. Apply brand share and annual net price once. This shortcut is for revenue only and does not yield stop counts. No change to generated CSV.
+
+### Excel cohort factors from persistence inputs
+
+In modern Excel use B2:B4 = 65%, 35%, 60%. A8:A31 holds calendar cohort years 1–24. Paste into B8 and fill through B10, then use =B10*$B$4 in B11 and fill down. Keep full precision. Use positive persistence inputs with B3 ≤ B2 ≤ 1 and B4 < 1.
+
+```excel
+=LET(steps,1200,age,(SEQUENCE(3*steps)-0.5)/steps,surv,IF(age<0.25,$B$2^(4*age),IF(age<1,$B$2*($B$3/$B$2)^((age-0.25)/0.75),$B$3*$B$4^(age-1))),weight,1-ABS(age-(A8-1)),SUMPRODUCT(surv,IF(weight>0,weight,0))/steps)
+```
+
+Age is elapsed years since initiation. Under uniform starts, the fraction of initiation dates putting that age in calendar cohort year j is max(0,1−abs(age−(j−1))). Multiply by survival and integrate with midpoint steps. 1,200 steps per year controls numerical precision only. At month 3, weights are 75% and 25% in years 1 and 2. At month 18 they are 50% in each of years 2 and 3. Verified factors 32.98194%, 38.54149%, 21.46064%. Expected months =12*(B8+B9+B10/(1-$B$4)) ≈ 15.021. This is a model of paid exposure, not end-of-year persistence.
