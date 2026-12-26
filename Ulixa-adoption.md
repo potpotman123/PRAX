@@ -6,6 +6,14 @@ Conditional on launch in 2027. This supersedes the commercial curve in [earlier 
 
 In the Excel layout, format rows 2–9 as percentages. Rows 4–6 are physician choice before generic substitution. Multiply rows 7–9 by the corresponding segment populations in thousands to reproduce rows 10–12. Row 13 sums the three. Multiply row 13 by annual net price in dollars and divide by 1,000 for US sales in millions. Paid duration already measures covered months. Applying another access, adherence, persistence or generic haircut would reduce volume twice.
 
+## Current acquisition inputs | 26 December 2026
+
+Decision-time classification. Hold 35% annual treatment changes × 30% mature capture for inadequate control. Stable, tolerant patients have zero direct starts. Untreated starts use 10% × 8%. The latter rounds the 8.13% estimate below, with equal decision rates across untreated histories assumed. Untreated annual physician shares are 2%, 4.8%, 6.4%, 7.2%, 7.6%, then 8% from 2032. The older 2% × 10% and 10% × 5% rows below are historical only.
+
+Excel rows 14–20 show written starts excluding current users, conversion, paid starts, opening active, stops, closing active and annual average active molecule users (k). Apply 70% once to new written starts. Carry closing users to next year's opening. Stops include exits by new patients. Assume 15 paid months on average with exponential retention. These are provisional, not observed launch data. Apply brand share once to row 20 to get row 13.
+
+[Optional generic substitution check](Ulixa-LOE-Excel.csv) uses the same updated molecule volume. Run ulixa_loe.py after ulixa_adoption.py. [IQVIA slide 26](https://accessiblemeds.org/wp-content/uploads/2025/10/GRxBiosims-2025-PPT-Scott-Biggs.pdf#page=27) supplies approximate monthly uptake for 2019–23. The 20% annual relative brand decline beyond month 12 is judgement. This separate check leaves the original generic curve in the main CSV unchanged.
+
 ## Treatment history and weighting
 
 Weights refer to switches or add-ons among inadequately controlled or intolerant patients. Assign the most advanced applicable history once. A combination failure takes precedence over failure of both drugs separately. No observed US cross-tab was found. These are the working hypotheses from the side discussion.
@@ -30,7 +38,7 @@ Use rounded 15% / 30% / 50% scenarios. These are prescription shares, with no pr
 
 The earlier screenshot used 60/75/90% conversion and 12/18/30 months. Its base implied 11.81% before removing active users and 10.56% after. The revised case trims access and duration to reflect payer friction and uncertain persistence. Neither set is observed commercial data.
 
-## Other segments
+## Other segments (historical assumptions)
 
 Use pre-Ulixa status to define mutually exclusive pools. A patient who changes drugs remains attributed to the original source group for the duration of that episode.
 
