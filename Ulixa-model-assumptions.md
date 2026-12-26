@@ -1,5 +1,7 @@
 # Ulixacaltamide in US essential tremor | Model assumptions
 
+[US launch WAC evidence and comparable drug prices](Ulixa-launch-WAC.md) · 26 December 2026 · $75,000 annual list price assumption, conditional on launch.
+
 **[Current Ulixa adoption model and treatment-history weights](Ulixa-adoption.md)** · [2027–2050 Excel rows](Ulixa-Excel-rows.csv) · Supersedes earlier US adoption assumptions.
 
 25 December 2026 · Working case conditional on approval · [Pitch](PRAX-pitch.md) · [Earlier valuation scenarios](Valuation.md) · [Clinical review](Clinical.md)
