@@ -103,3 +103,15 @@ Age is elapsed years since initiation. Under uniform starts, the fraction of ini
 ### Origin of the discontinuation shape
 
 [Farmer AAN 2026 safety summary](https://praxismedicines.com/wp-content/uploads/2026/08/Farmer_AAN2026_E3-Study-2_Plenary.pdf#page=14) dates most adverse events to titration, not necessarily the discontinuations. No monthly Ulixa persistence curve was fitted. Trial attrition is a proxy at 12 weeks. The 35% one-year and 60% subsequent inputs were selected to approximate the existing 15-month duration. Piecewise exponential interpolation imposes monthly conditional exits of 13.38%, 6.65% and 4.17%. Treat 15.02 months as a calibration check only.
+
+### Revised Excel cohort schedule | 26 December 2026
+
+Supersedes the prior retention formulas for the user's spreadsheet. AG4:AG7 = 65% at month 3, 35% at month 12, 60% conditional retention over months 12–24, 80% each year after month 24. User assumption, not measured persistence. Row 4 paid starts are in persons. The separate constant-hazard CSV remains historical.
+
+AG9 through AG12, fill down from AG9:
+
+```excel
+=LET(steps,1200,age,(SEQUENCE(4*steps)-0.5)/steps,surv,IF(age<=0.25,$AG$4^(4*age),IF(age<=1,$AG$4*($AG$5/$AG$4)^((age-0.25)/0.75),IF(age<=2,$AG$5*$AG$6^(age-1),$AG$5*$AG$6*$AG$7^(age-2)))),weight,1-ABS(age-(ROWS($AG$9:AG9)-1)),SUMPRODUCT(surv,IF(weight>0,weight,0))/steps)
+```
+
+AG13 =AG12*$AG$7 through AG32. First four annual factors are 32.98194%, 38.54149%, 22.30237%, 16.86983%. Lifetime months =12*(SUM(AG9:AG11)+AG12/(1-AG7)) = 21.38. In AJ5:BG28 reference factors $AG$9:$AG$32 and paid starts $AJ$4:$BG$4. Sum each column in row 29. Using 9,574 starts the 2027 cohort contributes 3,158, 3,690, 2,135 and 1,615 in its first four calendar years.
