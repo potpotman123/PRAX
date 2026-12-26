@@ -99,3 +99,7 @@ In modern Excel use B2:B4 = 65%, 35%, 60%. A8:A31 holds calendar cohort years 1�
 ```
 
 Age is elapsed years since initiation. Under uniform starts, the fraction of initiation dates putting that age in calendar cohort year j is max(0,1−abs(age−(j−1))). Multiply by survival and integrate with midpoint steps. 1,200 steps per year controls numerical precision only. At month 3, weights are 75% and 25% in years 1 and 2. At month 18 they are 50% in each of years 2 and 3. Verified factors 32.98194%, 38.54149%, 21.46064%. Expected months =12*(B8+B9+B10/(1-$B$4)) ≈ 15.021. This is a model of paid exposure, not end-of-year persistence.
+
+### Origin of the discontinuation shape
+
+[Farmer AAN 2026 safety summary](https://praxismedicines.com/wp-content/uploads/2026/08/Farmer_AAN2026_E3-Study-2_Plenary.pdf#page=14) dates most adverse events to titration, not necessarily the discontinuations. No monthly Ulixa persistence curve was fitted. Trial attrition is a proxy at 12 weeks. The 35% one-year and 60% subsequent inputs were selected to approximate the existing 15-month duration. Piecewise exponential interpolation imposes monthly conditional exits of 13.38%, 6.65% and 4.17%. Treat 15.02 months as a calibration check only.
