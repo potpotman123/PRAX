@@ -54,3 +54,7 @@ Include one declining cash flow tail if 2050 free cash flow is positive and the 
 ## Proposed company model | 27 December 2026
 
 Build the SOTP first, then explicit asset cash flows and a 2027–31 financing check. The $113.97/share estimate is provisional. Replace the flat 45% cash margin with direct product costs, launch costs, taxes and reinvestment before separately deducting unallocated overhead. Weight costs by probability of incurrence and separate delayed launch from permanent failure. Combine asset rNPVs plus valuation-date net cash less remaining corporate costs and other claims, then divide by consistent diluted shares. Test runway under actual outcome paths. Do not deduct cash burn a second time. [Edison example, exhibit 3](https://www.edisongroup.com/research/recce-pharmaceuticals-r327-progressing-in-rapid-infusion-study/32630/) · [Phase-cost treatment](https://ascpt.onlinelibrary.wiley.com/doi/10.1111/cts.70721)
+
+## Ulixa ET operating assumptions | 27 December 2026
+
+The [operating bridge and Excel formulas](Ulixa-operating-drivers.md) replace the provisional flat 45% margin for the supplied sales curve. First-year COGS is 5%, then 3% of net product sales. [Reproduce annual operating cash flow](ulixa_operating.py) before shared overhead, probability weighting and discounting. The earlier per-share illustration remains a historical shortcut.
