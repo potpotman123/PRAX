@@ -77,4 +77,6 @@ Needham's CAMP4 example for 2038 visibly reconciles as 335 − 27 − 3 − 107 
 
 ### End of annual Ulixa forecast
 
-For the current layout sum E41:AB41 (2027–50), excluding historical 2026 burn. The 2045–50 revenue decline from $1,083M to $479M implies roughly 15% annual erosion. Keep the prior −16% residual FCF assumption as an approximation if margins stabilize, excluding one-time releases. To value the residual use the normalized risk-weighted 2050 cash flow times (1+g)/(r−g) times the 2050 discount factor. Add the result once to the explicit forecast PV and carry the asset value into SOTP. [Negative growth example](https://pages.stern.nyu.edu/~adamodar/pdfiles/blog/TermValueMyth4.pdf).
+For the current layout sum E41:AB41 (2027–50), excluding historical 2026 burn. The 2045–50 revenue decline from $1,285M to $479M implies 17.91% annual erosion ($1,083M is 2046). Keep the prior −16% residual FCF assumption as an approximation if margins stabilize, excluding one-time releases. To value the residual use the normalized risk-weighted 2050 cash flow times (1+g)/(r−g) times the 2050 discount factor. Add the result once to the explicit forecast PV and carry the asset value into SOTP. [Negative growth example](https://pages.stern.nyu.edu/~adamodar/pdfiles/blog/TermValueMyth4.pdf).
+
+A $419M end-2050 risk-adjusted terminal value at an illustrative 9% rate and −16% growth implies $124.70M of risk-adjusted 2050 FCF. Its PV on Dec 27, 2026 is $52.91M under the worksheet timing convention.
