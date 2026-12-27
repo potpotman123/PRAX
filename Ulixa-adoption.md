@@ -1,5 +1,7 @@
 # US Ulixa adoption | 25 December 2026
 
+[Latest worksheet assumptions and valuation](Ulixa-current.md) supersede conflicting historical inputs below.
+
 Conditional on launch in 2027. This supersedes the commercial curve in [earlier research](Ulixa-model-assumptions.md). The earlier document retains the empirical work on the funnel and switching. No probability of regulatory success is embedded.
 
 [Excel layout](Ulixa-Excel-rows.csv) · [Annual data](Ulixa-adoption.csv) · [Recalculate with Python 3](ulixa_adoption.py)

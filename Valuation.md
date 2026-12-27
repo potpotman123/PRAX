@@ -1,5 +1,7 @@
 # Commercial thesis and scenario history
 
+[Latest worksheet assumptions and valuation](Ulixa-current.md) supersede conflicting historical inputs below.
+
 [US launch WAC evidence and comparable drug prices](Ulixa-launch-WAC.md) · 26 December 2026 · $75,000 annual list price assumption, conditional on launch.
 
 The [interactive model](PRAX-model.html) assumes approval. Its $339.62 reference is the December 21, 2026 close used in the draft. All inputs below are working estimates. Refresh before use.
@@ -59,9 +61,9 @@ Build the SOTP first, then explicit asset cash flows and a 2027–31 financing c
 
 The [operating bridge and Excel formulas](Ulixa-operating-drivers.md) replace the provisional flat 45% margin for the supplied sales curve. First-year COGS is 5%, then 3% of net product sales. [Reproduce annual operating cash flow](ulixa_operating.py) before shared overhead, probability weighting and discounting. The earlier per-share illustration remains a historical shortcut.
 
-### Current Excel build | 27 December 2026
+### Earlier Excel build | 27 December 2026
 
-Use the [current operating assumptions](Ulixa-ET-opex.md) and [Excel schedule](outputs/ulixa-et-20261227/Ulixa-ET-Operating-Drivers.xlsx) for the 40% worksheet. The workbook ends at conditional product free cash flow. Keep the discount factor in the main valuation file.
+The [benchmark operating assumptions](Ulixa-ET-opex.md) and [Excel schedule](outputs/ulixa-et-20261227/Ulixa-ET-Operating-Drivers.xlsx) document the earlier 40% worksheet. The workbook ends at conditional product free cash flow. Keep the discount factor in the main valuation file.
 
 The latest user worksheet shows 40% approval probability and COGS of 5%, 4%, 3% and then 2% from 2030. These supersede the 35% and 5%/3% in the prior illustration for the user's Excel case only. The historical operating script remains a separate benchmark. The worksheet uses a 27 December 2026 valuation date. After gross profit deduct direct ET R&D, selling and marketing, and any separate outbound royalties to reach product EBITDA, then deduct separately modeled depreciation to reach product EBIT. Keep shared overhead at company level. [Praxis Q3 2026 10-Q, MD&A](https://www.sec.gov/Archives/edgar/data/1689548/000168954826000089/prax-20260930.htm) includes commercial readiness in G&A. Reconcile that overlap before using a corporate cost baseline.
 

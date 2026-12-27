@@ -1,4 +1,6 @@
-# Ulixa for essential tremor — current operating assumptions
+# Ulixa for essential tremor — benchmark operating assumptions
+
+[Latest worksheet assumptions and valuation](Ulixa-current.md) supersede conflicting historical inputs below.
 
 27 December 2026. The [annual Excel schedule](outputs/ulixa-et-20261227/Ulixa-ET-Operating-Drivers.xlsx) supersedes the [earlier illustration](Ulixa-operating-drivers.md) for this worksheet. Values in USD millions use the [rounded sales curve](Valuation.md) and COGS rates of 5%, 4%, 3% then 2%. The 40% approval input is for reference. The build ends at conditional product cash flow.
 
