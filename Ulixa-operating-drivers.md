@@ -1,5 +1,7 @@
 # Ulixacaltamide in essential tremor | Operating assumptions
 
+**Historical version.** The [revised expense model](Ulixa-ET-opex.md) supersedes this schedule for the current worksheet. This note and its original script preserve the earlier assumptions.
+
 27 December 2026 · USD millions · 2027 assumed launch · 2041 assumed loss of exclusivity
 
 The [worldwide revenue forecast](Valuation.md) implies **$182.4m gross profit and a $57.2m free cash outflow in 2027** using these estimates. At $6,563m of 2040 sales, direct product FCF reaches $3,997m, or 60.9% of sales, before shared corporate costs. This operating build replaces the flat 45% FCF shortcut for this forecast. It stops before probability weighting and discounting.

@@ -61,4 +61,6 @@ The [operating bridge and Excel formulas](Ulixa-operating-drivers.md) replace th
 
 ### Current Excel build | 27 December 2026
 
+Use the [current operating assumptions](Ulixa-ET-opex.md) and [Excel schedule](outputs/ulixa-et-20261227/Ulixa-ET-Operating-Drivers.xlsx) for the 40% worksheet. The workbook ends at conditional product free cash flow. Keep the discount factor in the main valuation file.
+
 The latest user worksheet shows 40% approval probability and COGS of 5%, 4%, 3% and then 2% from 2030. These supersede the 35% and 5%/3% in the prior illustration for the user's Excel case only. The historical operating script remains a separate benchmark. The worksheet uses a 27 December 2026 valuation date. After gross profit deduct direct ET R&D, selling and marketing, and any separate outbound royalties to reach product EBITDA, then deduct separately modeled depreciation to reach product EBIT. Keep shared overhead at company level. [Praxis Q3 2026 10-Q, MD&A](https://www.sec.gov/Archives/edgar/data/1689548/000168954826000089/prax-20260930.htm) includes commercial readiness in G&A. Reconcile that overlap before using a corporate cost baseline.
