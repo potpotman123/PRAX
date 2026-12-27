@@ -58,3 +58,7 @@ Build the SOTP first, then explicit asset cash flows and a 2027–31 financing c
 ## Ulixa ET operating assumptions | 27 December 2026
 
 The [operating bridge and Excel formulas](Ulixa-operating-drivers.md) replace the provisional flat 45% margin for the supplied sales curve. First-year COGS is 5%, then 3% of net product sales. [Reproduce annual operating cash flow](ulixa_operating.py) before shared overhead, probability weighting and discounting. The earlier per-share illustration remains a historical shortcut.
+
+### Current Excel build | 27 December 2026
+
+The latest user worksheet shows 40% approval probability and COGS of 5%, 4%, 3% and then 2% from 2030. These supersede the 35% and 5%/3% in the prior illustration for the user's Excel case only. The historical operating script remains a separate benchmark. The worksheet uses a 27 December 2026 valuation date. After gross profit deduct direct ET R&D, selling and marketing, and any separate outbound royalties to reach product EBITDA, then deduct separately modeled depreciation to reach product EBIT. Keep shared overhead at company level. [Praxis Q3 2026 10-Q, MD&A](https://www.sec.gov/Archives/edgar/data/1689548/000168954826000089/prax-20260930.htm) includes commercial readiness in G&A. Reconcile that overlap before using a corporate cost baseline.
