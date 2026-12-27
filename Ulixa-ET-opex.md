@@ -30,3 +30,9 @@ Use 24.5% on positive EBIT, comprising 21% federal and 3.5% net state in the 202
 Use year-end net receivables plus current inventory less payables and accrued sales allowances. Ratios are 5.81% at Acadia in 2022, 7.30% at Madrigal in 2025 and 14.99% at [Neurocrine](https://www.sec.gov/Archives/edgar/data/914475/000091447526000007/nbix-20251231.htm) in 2025, where payables include other accruals. The median rounds to 7%. Deduct only the change. Use actual opening working capital when known. A decline in working capital temporarily releases cash.
 
 Check row 30 of the operating sheet. Product FCF is ($77.15M) in 2027, $241.20M in 2028, $671.91M in 2029, $3,998.46M in 2040 and $298.42M in 2050. Differences from unrounded Excel sales may affect the last digits.
+
+## Why use 7% of the change in sales?
+
+The 7% represents a constant ratio of operating working capital to annual net product sales. Assuming that ratio holds, the change in the balance equals 7% of the change in sales. Use zero opening NWC only if there was no prefunded inventory or other net operating balance. The ratio measures a timing difference, so accrued rebates reduce the funding need without deducting the rebate from revenue again.
+
+Using the same filings and definitions as above, prior-year ratios were 10.26% at Acadia, 12.54% at Madrigal and 12.55% at Neurocrine. The six-observation median is 11.40%. The 7% choice is relatively favorable for cash flow during growth. A direct ramp check for Madrigal gives ($69.935M − $22.588M) / ($958.403M − $180.133M) = 6.08%. Acadia and Neurocrine show −59.28% and 26.33% incremental ratios, respectively, illustrating the volatility of changes. Treat 7% as a forecast assumption pending actual collection and payment terms. Sources are the same adjacent fiscal-year columns in the linked 10-Ks.
