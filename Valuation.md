@@ -2,6 +2,8 @@
 
 [Latest worksheet assumptions and valuation](Ulixa-current.md) supersede conflicting historical inputs below.
 
+[Sum-of-the-parts valuation summary](SOTP/Valuation-Summary.md) · 28 December 2026 · supersedes the $2.5B other-asset placeholder, the flat 45% cash margin and the illustrative probability trees below for the current workbook.
+
 [US launch WAC evidence and comparable drug prices](Ulixa-launch-WAC.md) · 26 December 2026 · $75,000 annual list price assumption, conditional on launch.
 
 The [interactive model](PRAX-model.html) assumes approval. Its $339.62 reference is the December 21, 2026 close used in the draft. All inputs below are working estimates. Refresh before use.
