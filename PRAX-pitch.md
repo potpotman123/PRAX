@@ -3,21 +3,26 @@
 **Short thesis · December 23, 2026 · Draft for discussion**
 1. Company overview
 -    What is the company, what molecules does it have in pipeline, ulixa is lions share of valuation bc...
+
 2. Molecule overview
 - What is ulixa
 - Ulixa history, where did they get it from (how much did they get it for)
 - Past T-type calcium channel blockers have failed before (take this point from Culper)
+
 Thesis 1) Failures in Ph-2b and study 1 interim led to double endpoint changes
 - Lack of Archimedes spiral performance tests
 - 8 week rather than 12 week endpoint
 - a "blinded" trial with visibility into week 8 ulixa response rates from RW
+
 Thesis 2) Dropouts further complicate story
 - Huge chunk of data missing due to patient dropouts in trial
 - Two big complications from this: 1) data imputation and sensitivity analyses are quite suspicious and stat gaming leads to stat sig 2) treatment is not very tolerable and has adverse side effects --> so unlikely to be a commercial blockbuster even if approved
 - Show our own reconstructed stat analyses 
+
 Thesis 3) Efficacy is suspicious and not great at all
 - Even if we take the other two points to be moot (aka ulixa is statistically significant under all assumptions and under a more perfect endpoint), ulixa's efficacy is quite terrible does not seem to even hit MCID
 - Show mgmts hypocrisy and the literature
+
 Summary & Valuation
 - Summarize all three points and how flawed ulixa's trials have been
 - FURTHERMORE, mgmt has been here before --> talk about ataluren and relutrigine
