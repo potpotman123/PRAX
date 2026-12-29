@@ -16,6 +16,7 @@ Thesis 1) Failures in Ph-2b and study 1 interim led to double endpoint changes
 
 Thesis 2) Dropouts further complicate story
 - Huge chunk of data missing due to patient dropouts in trial
+- Also, mITT vs ITT ??
 - Two big complications from this: 1) data imputation and sensitivity analyses are quite suspicious and stat gaming leads to stat sig 2) treatment is not very tolerable and has adverse side effects --> so unlikely to be a commercial blockbuster even if approved
 - Show our own reconstructed stat analyses 
 
