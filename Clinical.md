@@ -14,6 +14,12 @@ The [Phase 2a PRAX-944-221 SAP §4.9.1, p. 20](https://cdn.clinicaltrials.gov/la
 
 In [US20250387382A1, Example 3, Scientific Rationale for Clinical Trial Design](https://patents.justia.com/patent/20250387382#:~:text=While%20mADL%20score%20was%20reduced), Praxis cites its Phase 2 analysis to question the measurement properties of spirals, cursive handwriting and social impact. Phase 2b mADL already excluded social impact. Moving to mADL11 dropped the two performance tasks. The application attributes the choice to alignment with FDA feedback and proposes a secondary dominant-hand spiral analysis.
 
+### Why spirals were part of the original mADL
+
+[Praxis February 2023 investor presentation, slides 15–16](https://www.sec.gov/Archives/edgar/data/1689548/000168954823000043/praxisfebruary2023corpor.htm) described the original Essential1 composite as “functionally relevant and FDA recommended” before the readout. It included bilateral spiral drawing and dominant-hand handwriting. This is management's characterization of the composite. It does not establish an FDA requirement for either task.
+
+[Ondo et al., 2021, discussion p. 4](https://tremorjournal.org/articles/665/files/submission/proof/665-1-4613-1-10-20211116.pdf#page=4) favored freehand spirals over handwriting on rater agreement and coverage of both hands. That comparison does not establish sensitivity to treatment or superiority over mADL11. [Praxis's Phase 2a Part A deck, slide 16](https://investors.praxismedicines.com/static-files/1f3041a9-edc0-47f0-a732-df8e59992a51#page=16) explicitly interpreted six participants' spiral results as evidence of functional improvement.
+
 ### What happened to the spiral test in Essential3?
 
 - The [2024 AAN design abstract](https://index.mirasmart.com/AAN2024/PDFfiles/AAN2024-006665.html) listed spirals as secondary. An [earlier registry copy](https://inclinicaltrials.com/essential-tremor/NCT06087276/details/) specified descriptive analysis. On [January 15, 2025](https://stockanalysis.com/stocks/prax/transcripts/305571-43rd-annual-j-p-morgan-healthcare-conference-2025/), Marcio Souza said collection continued outside the formal endpoint ranking, before the public futility announcement. The [later registry entry](https://clinicaltrials.gov/study/NCT06087276) omits spirals from the secondary list. No evidence of removal from a confirmatory testing hierarchy has been established.
