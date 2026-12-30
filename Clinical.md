@@ -23,8 +23,72 @@ In [US20250387382A1, Example 3, Scientific Rationale for Clinical Trial Design](
 ### What happened to the spiral test in Essential3?
 
 - The [2024 AAN design abstract](https://index.mirasmart.com/AAN2024/PDFfiles/AAN2024-006665.html) listed spirals as secondary. An [earlier registry copy](https://inclinicaltrials.com/essential-tremor/NCT06087276/details/) specified descriptive analysis. On [January 15, 2025](https://stockanalysis.com/stocks/prax/transcripts/305571-43rd-annual-j-p-morgan-healthcare-conference-2025/), Marcio Souza said collection continued outside the formal endpoint ranking, before the public futility announcement. The [later registry entry](https://clinicaltrials.gov/study/NCT06087276) omits spirals from the secondary list. No evidence of removal from a confirmatory testing hierarchy has been established.
-- The [2026 AAN abstract](https://index.mirasmart.com/AAN2026/PDFfiles/AAN2026-002206.html) confirms both studies collected dominant-hand spirals at baseline and Days 56 and 84. Researchers extracted 12 digital features and trained models to predict assignment and mADL11 change. They report strong association and improved sensitivity, without numerical randomized arm differences or held-out prediction metrics in the abstract.
-- Obtain the final protocol, SAP and scoring specifications. Request Study 1 differences versus placebo at both visits and Study 2 continuation versus withdrawal from Day 56 to 84, with confidence intervals, missingness by arm and conventional scores alongside automated features. Verify if scoring was fixed before unblinding and independently validated. Predicting the questionnaire response alone cannot establish a randomized effect on physical tremor. Missing disclosure leaves the direction unknown.
+
+### Essential3 spiral results and the 377-combination search
+
+**Research update · December 30, 2026.** Praxis did disclose randomized Study 1 comparisons. The evidence supports a small signal on some digitized drawing features at Week 8, with limited agreement with daily function. The presentation gives standardized differences rather than a placebo-adjusted change in conventional TETRAS spiral points. It cannot establish that ulixa has no biological activity.
+
+**Primary sources.** [Steven Petrou’s full AAN 2026 presentation, slides 9–14](https://praxismedicines.com/wp-content/uploads/2026/08/Petrou_AAN2026_Spirals.pdf#page=9) · [AAN abstract S11.004](https://index.mirasmart.com/AAN2026/PDFfiles/AAN2026-002206.html) · [Neurology DOI](https://doi.org/10.1212/WNL.0000000000215681) · [Praxis presentation index](https://praxismedicines.com/science/publications/?_meeting_filter=aan-annual-meeting&_years=2026) · [Study 1 poster](https://praxismedicines.com/wp-content/uploads/2026/08/Souza_AAN2026_E3-Study-1.pdf) · [Study 2 plenary](https://praxismedicines.com/wp-content/uploads/2026/08/Farmer_AAN2026_E3-Study-2_Plenary.pdf).
+
+#### What separated ulixa from placebo?
+
+[Slide 9](https://praxismedicines.com/wp-content/uploads/2026/08/Petrou_AAN2026_Spirals.pdf#page=9) describes 459 Study 1 participants, 225 ulixa and 234 placebo. Patients drew large and small dominant-hand spirals at baseline, Day 56 and Day 84. Researchers scanned the paper drawings, removed the template and measured changes from baseline in 13 features. These capture characteristics such as spatial spread, stroke regularity and high-frequency irregularity.
+
+| Study 1 measure · [slides 11–12](https://praxismedicines.com/wp-content/uploads/2026/08/Petrou_AAN2026_Spirals.pdf#page=11) | Day 56 | Day 84 |
+|---|---:|---:|
+| Feature analysis sample | 313 of 459 (68.2%) | 267 of 459 (58.2%) |
+| Individual features reported at nominal p < 0.05 on slide 11 | 4 of 13 | 0 of 13 |
+| Largest reported Cohen’s d | 0.26 | 0.25 |
+| Best large-spiral treatment assignment AUC | 0.613 | 0.601 |
+| Best small-spiral treatment assignment AUC | 0.646 | 0.620 |
+| Logistic regression AUC for mADL11 response, a different question | 0.59 | 0.70 |
+
+At Day 56 the four nominal findings were high-frequency power ratio (d = 0.26), line length ratio (0.26), segments (0.25) and curvature standard deviation (0.24). At Day 84 Praxis highlighted high-frequency power ratio (0.25), RMS deviation (0.22) and curvature standard deviation (0.21). Cohen’s d expresses between-arm separation in standard deviations. A value of 0.26 does **not** mean 26% tremor reduction.
+
+- High-frequency power ratio moved from 0.26 to 0.25. With fewer observations, loss of significance alone cannot establish waning efficacy. The slides do not establish why observations were missing or whether missingness differed by arm. Avoid treating every missing drawing as a discontinuation.
+- The slide gives a 0.05 threshold without exact p-values, confidence intervals or a clear multiplicity adjustment. A hypothetical Bonferroni threshold for 13 features at one visit would be 0.00385. We cannot determine which results survive. The individual tests and the composite search below are separate analyses.
+- Praxis reports direction agreement across large and small spirals for all 13 features at Day 84. This supports consistency across drawing formats. The same participants drew both sizes, so this is not independent replication.
+
+#### How the search worked
+
+[Slide 10](https://praxismedicines.com/wp-content/uploads/2026/08/Petrou_AAN2026_Spirals.pdf#page=10) says the initial all-feature composite did not discriminate between arms. The team then ranked **13 singles + 78 pairs + 286 triplets = 377 candidate subsets** by ROC AUC. They repeated the procedure across visits and spiral sizes and separately changed the target to responder status. These were overlapping combinations of 13 inputs, not 377 independent experiments.
+
+| Winning large-spiral subset | Features | AUC |
+|---|---|---:|
+| Day 56 | Convex hull % + curvature SD + width SD | 0.613 |
+| Day 84 | Area + convex hull % + high-frequency power ratio | 0.601 |
+
+Only convex hull % appeared in both winners. AUC measures ranking. At 0.613, the model ranks a randomly paired treated participant above a placebo participant about 61% of the time, counting ties as half. Chance is 50%. AUC does not measure the percentage of patients helped, the magnitude of symptom relief or statistical significance.
+
+Choosing the highest AUC on the same sample can inflate apparent performance. Slide 10 mentions held-out logistic regression as a check. The deck does not establish that the entire subset search ran inside each training fold for the reported treatment-arm winners. Request the validation protocol and out-of-sample estimates before calling these independently validated. To assess chance selection, permute treatment labels at participant level respecting randomization strata, rerun the full search and compare the maximum AUC with the observed maximum. This test has **not** been run. Published sample sizes alone cannot reproduce it.
+
+#### Why the green 0.70 is different
+
+[Slide 11](https://praxismedicines.com/wp-content/uploads/2026/08/Petrou_AAN2026_Spirals.pdf#page=11) defines response as an mADL11 decrease of at least three points at the visit, regardless of assignment. A placebo patient can qualify. This within-patient rule does not set a minimum between-group mean difference. The Day 84 single feature (convex hull %) scored 0.62, the selected two-feature composite (convex hull % and entropy) scored 0.64 and logistic regression scored 0.70. The reported k-means adjusted Rand index near zero indicates little agreement between unsupervised clusters and the response labels.
+
+The best reported individual correlation with mADL11 change was entropy at Day 84, Spearman ρ = 0.24. Praxis describes approximately 5.7% variance explained. Squaring a rank correlation gives about 5.8% on ranks and does not establish the fraction of raw mADL11 change explained.
+
+**Abstract versus slides.** The abstract describes 12 features, both studies, combined datasets and a strong association. The presentation describes 13 features in Study 1 and weak individual correlations. Ask which populations, feature definitions and models underpin each statement. A multivariate classifier of binary response and an individual correlation with continuous change can differ substantially. The discrepancy warrants clarification before alleging selective reporting.
+
+**Praxis’s counterargument.** [Slides 13–14](https://praxismedicines.com/wp-content/uploads/2026/08/Petrou_AAN2026_Spirals.pdf#page=13) argue that a brief drawing samples fluctuating tremor poorly compared with a multiday account of daily functioning. Weak agreement can reflect different constructs. It cannot establish functional unblinding or fabricated reports. The mADL11 writing question is distinct from the observed handwriting task. We found no separate Phase 3 handwriting performance result in these materials.
+
+#### How the first-line evidence compares
+
+| Source | Evidence | Limitation |
+|---|---|---|
+| [Calzetti et al., 1982](https://pubmed.ncbi.nlm.nih.gov/6815306/) · [full report](https://citeseerx.ist.psu.edu/document?doi=e2ee13733c2171d6d8f25085ee9d6bfbd127551a&repid=rep1&type=pdf) | Propranolol, 16 patients. Performance battery including handwriting, geometric figures and spiral tracing improved versus placebo (p < 0.01 at 120 mg/day). | Combined score in a crossover trial. |
+| [Findley et al., 1985, Fig. 2](https://jnnp.bmj.com/content/jnnp/48/9/911.full.pdf#page=3) | Primidone, 16 completers. Three blinded assessors rated the same task types. Performance favored primidone (p < 0.01). Approximate graph readings of 8.7 placebo and 6.6 primidone imply a 24% lower combined score. | Visual estimates only. Neither an isolated spiral change nor a percentage reduction in tremor amplitude. |
+| [Cleeves & Findley, 1988](https://jnnp.bmj.com/content/jnnp/51/3/379.full.pdf#page=2) | 15 completers. Propranolol 80 mg three times daily and long-acting 320 mg daily improved combined writing and tracing at trough (p < 0.01). | No significant separation at peak assessment. |
+| [Gironell et al., 1999](https://jamanetwork.com/journals/jamaneurology/fullarticle/774914) | Propranolol versus placebo, −4.95 points (p = 0.002) on combined clinical and motor scores including two spiral sizes. | Broader than spiral drawing. |
+| [Disability in essential tremor](https://pubmed.ncbi.nlm.nih.gov/2940473/) | In 18 patients, propranolol and primidone improved handwriting, drinking and eating. | Some other motor tasks did not improve. |
+| [Tremor Diary, Fig. 1](https://pdfs.semanticscholar.org/62f8/68defd3580711da2d2708ec8d1115c26c4fb.pdf#page=2) | During primidone titration over 80 days, right-hand spiral rating fell from 4–5 to 1. Left-hand rating stayed at 9. | One patient without placebo control. |
+| [Haubenberger et al., 2011](https://pubmed.ncbi.nlm.nih.gov/21714004/) | Nine ethanol-responsive patients, 54 drawings. Tablet measures were more sensitive than visual scoring to ethanol effects (p < 0.05). | Different intervention, selected population and time-resolved tablet method. |
+
+Further reading includes the [BMJ Clinical Evidence trial tables](https://pmc.ncbi.nlm.nih.gov/articles/PMC4681313/) and [Practical Neurology review of pen-and-paper tasks](https://pn.bmj.com/content/17/6/456). No like-for-like randomized spiral-only comparison against either first-line drug was identified. Avoid inferring superiority from p-values across trials.
+
+**For the pitch.** Four of 13 digitized spiral measures showed small nominal differences at eight weeks. None reached nominal significance at twelve weeks. Even after searching 377 combinations, the best twelve-week treatment-assignment AUC was 0.62 across both drawing sizes. The results offer limited objective corroboration of the reported functional benefit.
+
+**Still needed.** Obtain the final protocol, statistical analysis plan, scoring specifications and dates relative to unblinding. Request conventional scores, raw arm means, confidence intervals, denominators and exclusions by arm at both visits, plus Study 2 continuation versus withdrawal estimates from Day 56 to 84. Confirm the status of the original composite and whether the winning models generalize.
 
 ### Links to the short thesis
 
