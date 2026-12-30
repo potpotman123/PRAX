@@ -94,6 +94,18 @@ The best reported individual correlation with mADL11 change was entropy at Day 8
 
 **Praxis’s counterargument.** [Slides 13–14](https://praxismedicines.com/wp-content/uploads/2026/08/Petrou_AAN2026_Spirals.pdf#page=13) argue that a brief drawing samples fluctuating tremor poorly compared with a multiday account of daily functioning. Weak agreement can reflect different constructs. It cannot establish functional unblinding or fabricated reports. The mADL11 writing question is distinct from the observed handwriting task. We found no separate Phase 3 handwriting performance result in these materials.
 
+#### Spiral methods across trials
+
+A common task name masks differences in instructions, measurement and the question tested.
+
+| Setting | Drawing and scoring | What the result measures |
+|---|---|---|
+| 1982, 1985 and 1988 crossover trials below | Patients traced a spiral or drew inside a guide. Three human raters used 0–5 scores. | Performance combined tracing with handwriting and, in the first two trials, geometric figures. The reported p-values cannot isolate the spiral contribution. |
+| [Essential1 Phase 2b](https://praxismedicines.com/wp-content/uploads/2023/09/Able_IAPRD2023_E1_Readout.pdf) | TETRAS performance item 6, left and right hands. Standard TETRAS uses freehand drawing and visual 0–4 scoring. Exact Essential1 drawing instructions remain unconfirmed. | [Praxis item-level results](https://investors.praxismedicines.com/static-files/625750d7-3062-48e2-a29c-4b42af61123d) show little support from either hand. The primary mADL combined 11 ADLs with spirals and handwriting under a [modified 0–3 scoring scheme](https://patents.google.com/patent/US20250387382A1/en). Its p = 0.126 applies to the composite. |
+| [Essential3 Study 1](https://praxismedicines.com/wp-content/uploads/2026/08/Petrou_AAN2026_Spirals.pdf#page=9) | Large and small dominant-hand paper spirals. The [design description](https://patents.google.com/patent/US20250387382A1/en) specifies drawing between template lines without arm support. Software removed the template from scans and analyzed the stroke path. | Thirteen image-derived features and exploratory models. The drawings were outside the mADL11 primary endpoint. A static scan cannot directly measure pen speed or oscillations per second. |
+
+[Ondo et al. 2005](https://pubmed.ncbi.nlm.nih.gov/15619462/) directly compared tasks. Hand choice, support and instructions changed ratings. Reliability tended to favor freehand drawing. [Ondo et al. 2021](https://doi.org/10.5334/tohm.665) explains the TETRAS choice. These studies concern scoring reliability, not comparative drug sensitivity. [Haubenberger et al. 2011](https://pubmed.ncbi.nlm.nih.gov/21714004/) used time-stamped tablet positions to derive velocity, so its validation cannot automatically be transferred to scanned paper features.
+
 #### How the first-line evidence compares
 
 | Source | Evidence | Limitation |
