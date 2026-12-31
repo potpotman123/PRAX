@@ -1,0 +1,5 @@
+study,drug,outcome,time,active_baseline,placebo_baseline,input_type,active_input,placebo_input,reported_model_advantage_pts,active_improvement_pts,placebo_improvement_pts,active_pct,placebo_pct,gap_pp,gap_pts_as_pct_active_baseline,model_advantage_pct_active_baseline
+Gironell 1999,Propranolol,TCRS part 3,2 weeks,10.69,11.13,endpoint,5.50,10.06,4.50,5.190000,1.070000,48.550047,9.613657,38.936390,38.540692,42.095416
+Gunal 2000,Primidone,Functional score,4 weeks,8.00,8.00,endpoint,5.17,7.80,,2.830000,0.200000,35.375000,2.500000,32.875000,32.875000,
+Essential3 Study 1,Ulixacaltamide,mADL11,Day 56,18.5,18.4,change,-4.3,-1.7,2.57,4.300000,1.700000,23.243243,9.239130,14.004113,14.054054,13.891892
+Essential3 Study 1,Ulixacaltamide,mADL11,Mean of days 77 and 84,18.5,18.4,change,-3.4,-1.9,,3.400000,1.900000,18.378378,10.326087,8.052291,8.108108,

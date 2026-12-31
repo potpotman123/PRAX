@@ -1,6 +1,6 @@
 # PRAX short memo — ten exhibits
 
-Working exhibit plan for the [two-page pitch](PRAX-pitch.md) · December 2026. Exhibit 1 is charted. Exhibits 2–10 are proposed designs with source data and captions. Use the [December 27 operating model](Ulixa-current.md) in place of the older pricing scenarios in the pitch. Keep the mechanism and relutrigine precedent in the text to stay within ten graphics.
+Working exhibit plan for the [two-page pitch](PRAX-pitch.md) · December 2026. Exhibits 1 and 5 are charted. The other eight are proposed designs with source data and captions. Use the [December 27 operating model](Ulixa-current.md) in place of the older pricing scenarios in the pitch. Keep the mechanism and relutrigine precedent in the text to stay within ten graphics.
 
 ## Page 1 · What the Street expects and what the trials measured
 
@@ -52,13 +52,13 @@ Working exhibit plan for the [two-page pitch](PRAX-pitch.md) · December 2026. E
 
 [AAN slides 9–12](https://praxismedicines.com/wp-content/uploads/2026/08/Petrou_AAN2026_Spirals.pdf#page=9) · [Methods and author diligence](Clinical.md#essential3-spiral-results-and-the-377-combination-search)
 
-### Exhibit 5 — Four weeks later, a smaller gap
+### Exhibit 5 — How much did daily function scores improve?
 
-**Two paired bars per visit.** Study 1 mADL11 improvement, shown as positive points. Week 8 ulixa 4.3 versus placebo 1.7. Week 12 ulixa 3.4 versus placebo 1.9. Annotate differences of 2.6 and 1.5.
+![Changes in functional scores in two small crossover trials and Essential3](Exhibit-05.svg)
 
-**Caption.** The rounded between-arm gap was about 42% smaller at Week 12. These two estimates alone cannot establish a statistically significant decline in benefit.
+**Caption.** In Essential3, the gap between ulixa and placebo narrowed from 14.0 percentage points of baseline at Week 8 to 8.1 at Week 12. Two small, shorter crossover trials showed larger numerical gaps on other scales. These results cannot establish comparative superiority or prove waning efficacy.
 
-[Study 1 poster](https://praxismedicines.com/wp-content/uploads/2026/08/Souza_AAN2026_E3-Study-1.pdf) · [Clinical notes](Clinical.md#phase-3-essential3)
+[Source tables, calculation and limits](Ulixa-first-line.md) · [Editable SVG](Exhibit-05.svg) · [High-resolution PNG](Exhibit-05.png) · [CSV](Exhibit-05.csv)
 
 ## Page 2 · Missing outcomes, patient benefit and valuation
 
