@@ -2,6 +2,8 @@
 
 Ulixa (PRAX-944) is an oral T-type calcium channel inhibitor intended to reduce abnormal rhythmic activity in essential tremor. A change in physical shaking, an improvement in daily function and a willingness to keep paying for treatment are separate outcomes.
 
+See the [handwriting and bilateral spiral reconstruction](Ulixa-performance.md) for modeled Week 8 and Week 12 results, assumptions and reproducible calculations.
+
 ## Priority question — Do observed performance changes track reported functional gains?
 
 **Priority flag from the highlighted patent excerpt — Essential1, Phase 2b, Day 56.** In [WO 2024/182677 A1, printed pp. 47–48, discussion of Figures 10–14](https://patentimages.storage.googleapis.com/3a/ad/b8/461a1a6c6f2cd8/WO2024182677A1.pdf#page=48), Praxis reports favorable results relative to placebo on 8 of 11 daily activity items. On all three clinician-rated performance components (dominant-hand handwriting, left spiral and right spiral), “ulixacaltamide-treated patients demonstrated less improvement than those receiving placebo.” This is a numerical comparison. The passage does not establish statistically significant inferiority, worsening from baseline or failure of Phase 3.
