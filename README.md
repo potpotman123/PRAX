@@ -1,5 +1,9 @@
 # PRAX research checkpoint | December 27, 2026
 
+**[Sum-of-the-parts valuation summary](SOTP/Valuation-Summary.md)** · 28 December 2026 · [Corporate build](Corporate/Corporate-Build.md) · [Reproduce](SOTP/valuation_validation.py) · $128.38 a share on the inputs now in the workbook; see the note on which Ulixa case that reflects.
+
+**[Relutrigine and elsunersen diligence and rNPV](Other-Pipeline/Assumption-Summary.md)** · 28 December 2026 · [Reproduce](Other-Pipeline/rnpv_validation.py) · Combined risk-adjusted value $1.44B at 45% and 55% approval. Vormatrigine not valued.
+
 **[Start here for the latest Ulixa ET model](Ulixa-current.md)** · [Reproduce patient cohorts and rNPV](ulixa_snapshot.py) · 40% approval, 10.56% WACC.
 
 [US launch WAC evidence and comparable drug prices](Ulixa-launch-WAC.md) · 26 December 2026 · $75,000 annual list price assumption, conditional on launch.
