@@ -1,74 +1,72 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="788" viewBox="0 0 1200 788" role="img" aria-labelledby="title desc">
-<title id="title">How much did daily function scores improve?</title>
-<desc id="desc">The gap between treatment and placebo as a share of baseline was 38.9 percentage points for propranolol, 32.9 for primidone, and 14.0 then 8.1 for ulixacaltamide. These studies used different measures and cannot establish a drug ranking.</desc>
+<title id="title">How much did scores improve over placebo?</title>
+<desc id="desc">Net score improvements as shares of scale range and as gaps in percent improvement from baseline. Only the scale range is available for clinician-rated severity.</desc>
 <rect width="1200" height="788" fill="#ffffff"/>
 <g font-family="Helvetica">
-<text font-family="sans-serif" x="36" y="40" font-size="17" fill="#790d23" text-anchor="start" font-weight="bold">EXHIBIT  5      /      PRAX      •      ESSENTIAL TREMOR</text>
-<text font-family="sans-serif" x="36" y="92" font-size="42" fill="#1d2735" text-anchor="start" font-weight="bold">How much did daily function scores improve?</text>
-<text font-family="sans-serif" x="36" y="132" font-size="21" fill="#526373" text-anchor="start" font-weight="normal">Mean score improvement as a share of each group’s baseline. Larger values indicate greater improvement.</text>
+<text font-family="sans-serif" x="36" y="39" font-size="17" fill="#790d23" text-anchor="start" font-weight="bold">EXHIBIT  5      /      PRAX      •      ESSENTIAL TREMOR</text>
+<text font-family="sans-serif" x="36" y="92" font-size="42" fill="#1d2735" text-anchor="start" font-weight="bold">How much did scores improve over placebo?</text>
+<text font-family="sans-serif" x="36" y="130" font-size="22" fill="#526373" text-anchor="start" font-weight="normal">In Essential3, the mADL11 gap narrowed between Week 8 and Week 12 under both calculations.</text>
 <path d="M36 156 L1164 156" stroke="#dce3e7" stroke-width="1" fill="none"/>
-<text font-family="sans-serif" x="36" y="192" font-size="16" fill="#526373" text-anchor="start" font-weight="bold">STUDY AND VISIT</text>
-<circle cx="409" cy="186" r="8" fill="white" stroke="#1d2735" stroke-width="3"/>
-<text font-family="sans-serif" x="430" y="193" font-size="20" fill="#1d2735" text-anchor="start" font-weight="normal">Placebo</text>
-<circle cx="559" cy="186" r="8" fill="#1d2735" stroke="#1d2735" stroke-width="3"/>
-<text font-family="sans-serif" x="580" y="193" font-size="20" fill="#1d2735" text-anchor="start" font-weight="normal">Active drug</text>
-<text font-family="sans-serif" x="1162" y="192" font-size="16" fill="#526373" text-anchor="end" font-weight="bold">GAP (PP)</text>
-<text font-family="sans-serif" x="400.0" y="233" font-size="17" fill="#526373" text-anchor="middle" font-weight="normal">0%</text>
-<path d="M400.0 248 L400.0 621" stroke="#dce3e7" stroke-width="1.2" fill="none"/>
-<text font-family="sans-serif" x="518.0" y="233" font-size="17" fill="#526373" text-anchor="middle" font-weight="normal">10%</text>
-<path d="M518.0 248 L518.0 621" stroke="#dce3e7" stroke-width="1.2" fill="none"/>
-<text font-family="sans-serif" x="636.0" y="233" font-size="17" fill="#526373" text-anchor="middle" font-weight="normal">20%</text>
-<path d="M636.0 248 L636.0 621" stroke="#dce3e7" stroke-width="1.2" fill="none"/>
-<text font-family="sans-serif" x="754.0" y="233" font-size="17" fill="#526373" text-anchor="middle" font-weight="normal">30%</text>
-<path d="M754.0 248 L754.0 621" stroke="#dce3e7" stroke-width="1.2" fill="none"/>
-<text font-family="sans-serif" x="872.0" y="233" font-size="17" fill="#526373" text-anchor="middle" font-weight="normal">40%</text>
-<path d="M872.0 248 L872.0 621" stroke="#dce3e7" stroke-width="1.2" fill="none"/>
-<text font-family="sans-serif" x="990.0" y="233" font-size="17" fill="#526373" text-anchor="middle" font-weight="normal">50%</text>
-<path d="M990.0 248 L990.0 621" stroke="#dce3e7" stroke-width="1.2" fill="none"/>
-<path d="M36 430 L1164 430" stroke="#dce3e7" stroke-width="2" fill="none"/>
-<text font-family="sans-serif" x="36" y="284" font-size="24" fill="#486477" text-anchor="start" font-weight="bold">Propranolol  /  2 weeks</text>
-<text font-family="sans-serif" x="36" y="311" font-size="17" fill="#526373" text-anchor="start" font-weight="normal">TCRS part 3  ·  n = 16</text>
-<path d="M513.44 287 L972.89 287" stroke="#486477" stroke-width="4" fill="none"/>
-<circle cx="513.44" cy="287" r="8" fill="white" stroke="#486477" stroke-width="3"/>
-<circle cx="972.89" cy="287" r="8" fill="#486477" stroke="#486477" stroke-width="3"/>
-<rect x="427.44000000000005" y="272" width="73" height="30" fill="#ffffff"/>
-<rect x="985.89" y="272" width="73" height="30" fill="#ffffff"/>
-<text font-family="sans-serif" x="496.44000000000005" y="294" font-size="20" fill="#1d2735" text-anchor="end" font-weight="normal">9.6%</text>
-<text font-family="sans-serif" x="989.89" y="294" font-size="20" fill="#486477" text-anchor="start" font-weight="bold">48.6%</text>
-<text font-family="sans-serif" x="1162" y="297" font-size="32" fill="#486477" text-anchor="end" font-weight="bold">38.9</text>
-<text font-family="sans-serif" x="36" y="377" font-size="24" fill="#486477" text-anchor="start" font-weight="bold">Primidone  /  4 weeks</text>
-<text font-family="sans-serif" x="36" y="404" font-size="17" fill="#526373" text-anchor="start" font-weight="normal">Functional score  ·  n = 19</text>
-<path d="M429.5 380 L817.42 380" stroke="#486477" stroke-width="4" fill="none"/>
-<circle cx="429.5" cy="380" r="8" fill="white" stroke="#486477" stroke-width="3"/>
-<circle cx="817.42" cy="380" r="8" fill="#486477" stroke="#486477" stroke-width="3"/>
-<rect x="343.5" y="365" width="73" height="30" fill="#ffffff"/>
-<rect x="830.42" y="365" width="73" height="30" fill="#ffffff"/>
-<text font-family="sans-serif" x="412.5" y="387" font-size="20" fill="#1d2735" text-anchor="end" font-weight="normal">2.5%</text>
-<text font-family="sans-serif" x="834.42" y="387" font-size="20" fill="#486477" text-anchor="start" font-weight="bold">35.4%</text>
-<text font-family="sans-serif" x="1162" y="390" font-size="32" fill="#486477" text-anchor="end" font-weight="bold">32.9</text>
-<text font-family="sans-serif" x="36" y="482" font-size="24" fill="#790d23" text-anchor="start" font-weight="bold">Ulixa  /  Week 8</text>
-<text font-family="sans-serif" x="36" y="509" font-size="17" fill="#526373" text-anchor="start" font-weight="normal">mADL11  ·  Day 56</text>
-<path d="M509.02 485 L674.27 485" stroke="#790d23" stroke-width="4" fill="none"/>
-<circle cx="509.02" cy="485" r="8" fill="white" stroke="#790d23" stroke-width="3"/>
-<circle cx="674.27" cy="485" r="8" fill="#790d23" stroke="#790d23" stroke-width="3"/>
-<rect x="423.02" y="470" width="73" height="30" fill="#ffffff"/>
-<rect x="687.27" y="470" width="73" height="30" fill="#ffffff"/>
-<text font-family="sans-serif" x="492.02" y="492" font-size="20" fill="#1d2735" text-anchor="end" font-weight="normal">9.2%</text>
-<text font-family="sans-serif" x="691.27" y="492" font-size="20" fill="#790d23" text-anchor="start" font-weight="bold">23.2%</text>
-<text font-family="sans-serif" x="1162" y="495" font-size="32" fill="#790d23" text-anchor="end" font-weight="bold">14.0</text>
-<text font-family="sans-serif" x="36" y="575" font-size="24" fill="#790d23" text-anchor="start" font-weight="bold">Ulixa  /  Week 12</text>
-<text font-family="sans-serif" x="36" y="602" font-size="17" fill="#526373" text-anchor="start" font-weight="normal">mADL11  ·  mean of Days 77 and 84</text>
-<path d="M521.85 578 L616.86 578" stroke="#790d23" stroke-width="4" fill="none"/>
-<circle cx="521.85" cy="578" r="8" fill="white" stroke="#790d23" stroke-width="3"/>
-<circle cx="616.86" cy="578" r="8" fill="#790d23" stroke="#790d23" stroke-width="3"/>
-<rect x="435.85" y="563" width="73" height="30" fill="#ffffff"/>
-<rect x="629.86" y="563" width="73" height="30" fill="#ffffff"/>
-<text font-family="sans-serif" x="504.85" y="585" font-size="20" fill="#1d2735" text-anchor="end" font-weight="normal">10.3%</text>
-<text font-family="sans-serif" x="633.86" y="585" font-size="20" fill="#790d23" text-anchor="start" font-weight="bold">18.4%</text>
-<text font-family="sans-serif" x="1162" y="588" font-size="32" fill="#790d23" text-anchor="end" font-weight="bold">8.1</text>
-<path d="M36 635 L1164 635" stroke="#dce3e7" stroke-width="1" fill="none"/>
-<text font-family="sans-serif" x="36" y="666" font-size="21" fill="#1d2735" text-anchor="start" font-weight="bold">Different scales, durations and trial designs limit comparisons across drugs.</text>
-<text font-family="sans-serif" x="36" y="695" font-size="18" fill="#526373" text-anchor="start" font-weight="normal">The two older studies used crossover designs. Essential3 analyzed 199 on ulixa and 233 on placebo in parallel.</text>
-<text font-family="sans-serif" x="36" y="720" font-size="17" fill="#526373" text-anchor="start" font-weight="normal">Gaps use unrounded values and are in percentage points. A second disability measure for propranolol was nonsignificant (p = 0.11).</text>
-<text font-family="sans-serif" x="36" y="761" font-size="16" fill="#526373" text-anchor="start" font-weight="normal">Sources   Gironell et al. (1999), Table 1    /    Gunal et al. (2000), Table 1    /    Praxis, October 2025 Form 8-K and MDS 2026</text>
+<text font-family="sans-serif" x="36" y="195" font-size="22" fill="#1d2735" text-anchor="start" font-weight="bold">Treatment and visit</text>
+<text font-family="sans-serif" x="36" y="222" font-size="17" fill="#526373" text-anchor="start" font-weight="normal">Measure and scoring range</text>
+<text font-family="sans-serif" x="345" y="195" font-size="23" fill="#1d2735" text-anchor="start" font-weight="bold">% of possible scale range</text>
+<text font-family="sans-serif" x="345" y="222" font-size="17" fill="#526373" text-anchor="start" font-weight="normal">Net point improvement ÷ scale width</text>
+<text font-family="sans-serif" x="765" y="195" font-size="23" fill="#1d2735" text-anchor="start" font-weight="bold">Improvement from baseline</text>
+<text font-family="sans-serif" x="765" y="222" font-size="17" fill="#526373" text-anchor="start" font-weight="normal">Active % minus placebo % (percentage points)</text>
+<text font-family="sans-serif" x="345.0" y="258" font-size="16" fill="#526373" text-anchor="middle" font-weight="normal">0%</text>
+<path d="M345.0 270 L345.0 619" stroke="#dce3e7" stroke-width="1.2" fill="none"/>
+<text font-family="sans-serif" x="418.5" y="258" font-size="16" fill="#526373" text-anchor="middle" font-weight="normal">10%</text>
+<path d="M418.5 270 L418.5 619" stroke="#dce3e7" stroke-width="1.2" fill="none"/>
+<text font-family="sans-serif" x="492.0" y="258" font-size="16" fill="#526373" text-anchor="middle" font-weight="normal">20%</text>
+<path d="M492.0 270 L492.0 619" stroke="#dce3e7" stroke-width="1.2" fill="none"/>
+<text font-family="sans-serif" x="565.5" y="258" font-size="16" fill="#526373" text-anchor="middle" font-weight="normal">30%</text>
+<path d="M565.5 270 L565.5 619" stroke="#dce3e7" stroke-width="1.2" fill="none"/>
+<text font-family="sans-serif" x="639.0" y="258" font-size="16" fill="#526373" text-anchor="middle" font-weight="normal">40%</text>
+<path d="M639.0 270 L639.0 619" stroke="#dce3e7" stroke-width="1.2" fill="none"/>
+<text font-family="sans-serif" x="765.0" y="258" font-size="16" fill="#526373" text-anchor="middle" font-weight="normal">0</text>
+<path d="M765.0 270 L765.0 538" stroke="#dce3e7" stroke-width="1.2" fill="none"/>
+<text font-family="sans-serif" x="838.5" y="258" font-size="16" fill="#526373" text-anchor="middle" font-weight="normal">10</text>
+<path d="M838.5 270 L838.5 538" stroke="#dce3e7" stroke-width="1.2" fill="none"/>
+<text font-family="sans-serif" x="912.0" y="258" font-size="16" fill="#526373" text-anchor="middle" font-weight="normal">20</text>
+<path d="M912.0 270 L912.0 538" stroke="#dce3e7" stroke-width="1.2" fill="none"/>
+<text font-family="sans-serif" x="985.5" y="258" font-size="16" fill="#526373" text-anchor="middle" font-weight="normal">30</text>
+<path d="M985.5 270 L985.5 538" stroke="#dce3e7" stroke-width="1.2" fill="none"/>
+<text font-family="sans-serif" x="1059.0" y="258" font-size="16" fill="#526373" text-anchor="middle" font-weight="normal">40</text>
+<path d="M1059.0 270 L1059.0 538" stroke="#dce3e7" stroke-width="1.2" fill="none"/>
+<path d="M36 399 L1164 399" stroke="#dce3e7" stroke-width="1" fill="none"/>
+<path d="M36 541 L1164 541" stroke="#dce3e7" stroke-width="1" fill="none"/>
+<text font-family="sans-serif" x="36" y="297" font-size="22" fill="#486477" text-anchor="start" font-weight="bold">Propranolol  /  2 weeks</text>
+<text font-family="sans-serif" x="36" y="320" font-size="17" fill="#526373" text-anchor="start" font-weight="normal">TCRS part 3  ·  0–28</text>
+<rect x="345" y="287" width="108.15" height="22" fill="#486477"/>
+<text font-family="sans-serif" x="725" y="306" font-size="22" fill="#486477" text-anchor="end" font-weight="bold">14.7%</text>
+<rect x="765" y="287" width="286.18" height="22" fill="#486477"/>
+<text font-family="sans-serif" x="1164" y="306" font-size="22" fill="#486477" text-anchor="end" font-weight="bold">38.9 pp</text>
+<text font-family="sans-serif" x="36" y="364" font-size="22" fill="#486477" text-anchor="start" font-weight="bold">Primidone  /  4 weeks</text>
+<text font-family="sans-serif" x="36" y="387" font-size="17" fill="#526373" text-anchor="start" font-weight="normal">Functional score  ·  0–11</text>
+<rect x="345" y="354" width="175.73" height="22" fill="#486477"/>
+<text font-family="sans-serif" x="725" y="373" font-size="22" fill="#486477" text-anchor="end" font-weight="bold">23.9%</text>
+<rect x="765" y="354" width="241.63" height="22" fill="#486477"/>
+<text font-family="sans-serif" x="1164" y="373" font-size="22" fill="#486477" text-anchor="end" font-weight="bold">32.9 pp</text>
+<text font-family="sans-serif" x="36" y="434" font-size="22" fill="#790d23" text-anchor="start" font-weight="bold">Ulixa  /  Week 8</text>
+<text font-family="sans-serif" x="36" y="457" font-size="17" fill="#526373" text-anchor="start" font-weight="normal">mADL11  ·  0–33</text>
+<rect x="345" y="424" width="57.91" height="22" fill="#790d23"/>
+<text font-family="sans-serif" x="725" y="443" font-size="22" fill="#790d23" text-anchor="end" font-weight="bold">7.9%</text>
+<rect x="765" y="424" width="102.93" height="22" fill="#790d23"/>
+<text font-family="sans-serif" x="1164" y="443" font-size="22" fill="#790d23" text-anchor="end" font-weight="bold">14.0 pp</text>
+<text font-family="sans-serif" x="36" y="504" font-size="22" fill="#790d23" text-anchor="start" font-weight="bold">Ulixa  /  Week 12</text>
+<text font-family="sans-serif" x="36" y="527" font-size="17" fill="#526373" text-anchor="start" font-weight="normal">mADL11  ·  0–33</text>
+<rect x="345" y="494" width="33.41" height="22" fill="#790d23"/>
+<text font-family="sans-serif" x="725" y="513" font-size="22" fill="#790d23" text-anchor="end" font-weight="bold">4.5%</text>
+<rect x="765" y="494" width="59.18" height="22" fill="#790d23"/>
+<text font-family="sans-serif" x="1164" y="513" font-size="22" fill="#790d23" text-anchor="end" font-weight="bold">8.1 pp</text>
+<text font-family="sans-serif" x="36" y="580" font-size="22" fill="#790d23" text-anchor="start" font-weight="bold">Ulixa  /  Week 8</text>
+<text font-family="sans-serif" x="36" y="603" font-size="17" fill="#526373" text-anchor="start" font-weight="normal">CGI-S severity  ·  1–7</text>
+<rect x="345" y="570" width="35.52" height="22" fill="#790d23"/>
+<text font-family="sans-serif" x="725" y="589" font-size="22" fill="#790d23" text-anchor="end" font-weight="bold">4.8%</text>
+<text font-family="sans-serif" x="765" y="588" font-size="19" fill="#526373" text-anchor="start" font-weight="normal">Baseline score unavailable</text>
+<path d="M36 636 L1164 636" stroke="#dce3e7" stroke-width="1" fill="none"/>
+<text font-family="sans-serif" x="36" y="669" font-size="21" fill="#1d2735" text-anchor="start" font-weight="bold">Different outcomes, durations and trial designs limit comparisons across drugs.</text>
+<text font-family="sans-serif" x="36" y="699" font-size="17" fill="#526373" text-anchor="start" font-weight="normal">Crossover trials analyzed 16 people for propranolol and 19 for primidone. Essential3 analyzed 199 on ulixa and 233 on placebo.</text>
+<text font-family="sans-serif" x="36" y="725" font-size="17" fill="#526373" text-anchor="start" font-weight="normal">Week 12 averages Days 77 and 84. A separate disability measure for propranolol did not reach significance (p = 0.11).</text>
+<text font-family="sans-serif" x="36" y="761" font-size="16" fill="#526373" text-anchor="start" font-weight="normal">Sources   Gironell (1999)   /   Gunal (2000)   /   BMJ Clinical Evidence   /   Praxis 8-K and MDS 2026   /   NCT06087276</text>
 </g></svg>

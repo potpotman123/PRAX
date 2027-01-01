@@ -52,11 +52,11 @@ Working exhibit plan for the [two-page pitch](PRAX-pitch.md) · December 2026. E
 
 [AAN slides 9–12](https://praxismedicines.com/wp-content/uploads/2026/08/Petrou_AAN2026_Spirals.pdf#page=9) · [Methods and author diligence](Clinical.md#essential3-spiral-results-and-the-377-combination-search)
 
-### Exhibit 5 — How much did daily function scores improve?
+### Exhibit 5 — How much did scores improve over placebo?
 
-![Changes in functional scores in two small crossover trials and Essential3](Exhibit-05.svg)
+![Net improvement relative to scale width and starting scores in three trials](Exhibit-05.svg)
 
-**Caption.** In Essential3, the gap between ulixa and placebo narrowed from 14.0 percentage points of baseline at Week 8 to 8.1 at Week 12. Two small, shorter crossover trials showed larger numerical gaps on other scales. These results cannot establish comparative superiority or prove waning efficacy.
+**Caption.** In Essential3, the mADL11 gap narrowed from 7.9% to 4.5% of the scale range between Weeks 8 and 12. The gap in improvement from baseline narrowed from 14.0 to 8.1 percentage points. Two small, shorter crossover trials showed larger numerical gaps on other scales. These results cannot establish comparative superiority or prove waning efficacy.
 
 [Source tables, calculation and limits](Ulixa-first-line.md) · [Editable SVG](Exhibit-05.svg) · [High-resolution PNG](Exhibit-05.png) · [CSV](Exhibit-05.csv)
 

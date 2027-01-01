@@ -1,12 +1,26 @@
 # Baseline comparisons for essential tremor
 
-[Exhibit 5](Exhibits.md#exhibit-5--how-much-did-daily-function-scores-improve) · [Editable SVG](Exhibit-05.svg) · [High-resolution PNG](Exhibit-05.png) · [Source inputs and calculations](Exhibit-05.csv) · [Generator](ulixa_firstline.py) · 31 December 2026
+[Exhibit 5](Exhibits.md#exhibit-5--how-much-did-scores-improve-over-placebo) · [Editable SVG](Exhibit-05.svg) · [High-resolution PNG](Exhibit-05.png) · [Source inputs and calculations](Exhibit-05.csv) · [Generator](ulixa_firstline.py) · Updated 1 January 2027
 
-![Active and placebo changes in daily function scores](Exhibit-05.png)
+![Score changes over placebo using two denominators](Exhibit-05.png)
 
 **What I would publish.** In Essential3, the gap between ulixa and placebo in mean improvement relative to baseline narrowed from about 14 percentage points at Week 8 to 8 at Week 12. Two small, shorter crossover trials reported larger numerical gaps on other daily function scales. Essential3 leaves the question of how ulixa compares with first-line drugs unanswered.
 
-This exhibit replaces the proposed comparison based on percent of the maximum scale range. It uses selected placebo-controlled studies reporting **daily function** with a verifiable pretreatment score. The selection is illustrative. No pooled estimate, superiority test, regulatory inference or change to the revenue model follows from these percentages. The older studies enrolled few patients, each receiving several treatments, while Essential3 assigned separate groups. The visits, items, scoring, background medication and handling of missing assessments differ. For a directly randomized add-on comparison see [the propranolol subgroup](Ulixa-MCID.md#global-impressions-and-first-line-positioning).
+This two-panel exhibit supersedes the baseline-only chart. It uses selected placebo-controlled studies reporting **daily function** with a verifiable pretreatment score. The final row separately shows the clinician’s global severity assessment. The selection is illustrative. No pooled estimate, superiority test, regulatory inference or change to the revenue model follows from these percentages. The older studies enrolled few patients, each receiving several treatments, while Essential3 assigned separate groups. The visits, items, scoring, background medication and handling of missing assessments differ. For a directly randomized add-on comparison see [the propranolol subgroup](Ulixa-MCID.md#global-impressions-and-first-line-positioning).
+
+## Two denominators
+
+| Outcome | Scale | Active minus placebo improvement | Share of scale width | Difference in improvement from baseline |
+|---|---:|---:|---:|---:|
+| Propranolol, 2 weeks | 0–28 | 4.12 | 14.7% | 38.9 pp |
+| Primidone, 4 weeks | 0–11 | 2.63 | 23.9% | 32.9 pp |
+| Ulixa mADL11, Week 8 | 0–33 | 2.60 | 7.9% | 14.0 pp |
+| Ulixa mADL11, Week 12 | 0–33 | 1.50 | 4.5% | 8.1 pp |
+| Ulixa CGI-S, Week 8 | 1–7 | 0.29 | 4.8% | Unavailable |
+
+The left panel divides the difference in point reductions by the maximum minus minimum score and multiplies by 100. It uses the published arm summaries throughout. Using the precise modeled ulixa Week 8 contrast of 2.57 instead of the 2.60 difference from rounded summaries gives 7.8%. The historical drug order reverses with the denominator, illustrating why the figure cannot establish relative efficacy.
+
+Scale bounds come from Gironell Table 1, the [BMJ primidone evidence table](https://pmc.ncbi.nlm.nih.gov/articles/PMC4681313/), [Praxis mADL11 scoring, slide 10](https://www.sec.gov/Archives/edgar/data/1689548/000168954824000086/praxiscorporatedeckaugus.htm) and the [Essential3 registry](https://clinicaltrials.gov/study/NCT06087276). The October 2025 filing below gives CGI-S reductions of 0.41 and 0.12. The scale spans six points. Neither arm’s CGI-S starting score was verified, so the right panel and CSV leave this comparison unavailable.
 
 ## Source inputs
 
