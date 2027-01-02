@@ -35,6 +35,7 @@ Run `python3 figure_01.py` with PyMuPDF. Prices use [Digrin](https://www.digrin.
 
 **Check.** ($189.99 − $57.35) / ($324.70 − $22.28). This measures event timing, without attributing every dollar to ulixa. [Monthly prices](https://www.digrin.com/stocks/detail/PRAX/price) · [October prices](https://www.financecharts.com/stocks/PRAX/value/pe-ratio-averages). Verify the broker inputs below before publication.
 
+[Sell-side PoS and sales table for Figure 1](Exhibit-01-sell-side.csv) · Blank cells indicate missing evidence. PoS values and sales figures use December 29 LSEG excerpt notes unless indicated. [William Blair](https://www.williamblair.com/News/Praxis-Precision-Medicines-Inc-Research-Initiation) describes roughly $10B of achievable global peak sales. [Guggenheim coverage](https://za.investing.com/news/analyst-ratings/guggenheim-raises-praxis-precision-medicines-stock-price-target-on-essential-tremor-opportunity-93CH-4106004) reports about $6B US peak in February 2026. Do not average sales across geographies or treat cited consensus as a proprietary estimate.
 <details><summary>Broker inputs and provenance</summary>
 
 | Broker | Note date in 2026 | Reported probability |
