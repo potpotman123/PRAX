@@ -15,7 +15,7 @@
 | 9 | [Getting Patients Onto Ulixa Is Only Half the Battle](#figure-9) | Valuation | Patient funnel and annual revenue forecast |
 | 10 | [Even $5 Billion in Peak Sales Isn't Enough](#figure-10) | Valuation | Standalone sum-of-the-parts valuation |
 
-**Production status.** Figure 1 has two source graphics to edit. Figure 7 is rendered and was previously numbered 5. The other eight are specifications. Use the figure numbers above for all report references and filenames.
+**Production status.** Figure 1 is rendered with broker verification pending. Figure 7 is rendered and was previously numbered 5. The other eight are specifications. Use the figure numbers above for all report references and filenames.
 
 **Style.** White background, charcoal text, slate comparisons and burgundy #790D23 for emphasis. Highlight original documents in pale yellow. Preserve the speaker, date and surrounding language in crops. Label any emphasis added. Use dashed outlines or hatching for estimates and solid marks for reported data. Keep source, visit and analysis population visible at final print size. Save editable SVG, high-resolution PNG and underlying CSV where applicable, following the Exhibit-07 naming convention.
 
@@ -23,7 +23,13 @@
 
 ## 1. Wall Street Has Already Declared Victory
 
-**After the investment setup.** Give two-thirds of the width to a simplified [stock chart](PRAX-catalysts.png). Update it through the December 31 close. Mark February 2025 futility, October 2025 Essential3 results, December 2025 EMBOLD, June 2026 POWER1, December 2026 relutrigine CRL and the January 2027 PDUFA target as a future event. Highlight $57.35 to $189.99 over October 16–17, 2025, or +231%. Use the [broker bars](Exhibit-01.svg) on the right with a common 0–100% axis and a contrasting 40% model estimate.
+[Figure 1 PNG](Exhibit-01.png) · [Editable SVG](Exhibit-01.svg) · [Prices](Exhibit-01-prices.csv) · [Broker inputs](Exhibit-01-brokers.csv) · [Generator](figure_01.py)
+
+![PRAX share price and approval estimates](Exhibit-01.png)
+
+Run `python3 figure_01.py` with PyMuPDF. Prices use [Digrin](https://www.digrin.com/stocks/detail/PRAX/price) monthly closes dated to the last trading day through June 2025 and [ChartExchange](https://chartexchange.com/symbol/nasdaq-prax/historical/) daily closes from July 15, 2025. The price markers track market sessions (Feb 28, Dec 5, Jun 2 and Dec 16) and may follow the news date. The future FDA target is displayed below the plot. The eight estimates come from the research notes below. They have not been independently verified against complete reports.
+
+**After the investment setup.** Give two-thirds of the width to a simplified [stock chart](PRAX-catalysts.png). Update it through the December 31 close. Mark February 2025 futility, October 2025 Essential3 results, December 2025 EMBOLD, June 2026 POWER1, December 2026 relutrigine CRL and the January 2027 PDUFA target as a future event. Highlight $57.35 to $189.99 over October 16–17, 2025, or +231%. Use the [original broker bars](https://github.com/potpotman123/PRAX/blob/9da79f1c83aa525d6ae1c17133763859d105b92b/Exhibit-01.svg) on the right with a common 0–100% axis and a contrasting 40% model estimate.
 
 **Caption.** Two sessions around the Essential3 readout accounted for 43.9% of the three-year dollar gain per share. The median approval estimate in our eight-report sample was 85%.
 
