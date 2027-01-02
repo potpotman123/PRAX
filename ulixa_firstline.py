@@ -1,4 +1,4 @@
-"""Rebuild Exhibit 5 and its data. See Ulixa-first-line.md for the source trail."""
+"""Rebuild Exhibit 7 and its data. See Ulixa-first-line.md for the source trail."""
 from csv import writer
 from decimal import Decimal as D
 from pathlib import Path
@@ -32,7 +32,7 @@ def rates(row):
             low,high,da-dp,100*(da-dp)/(high-low))
 
 def write_data(results):
-    with (ROOT/'Exhibit-05.csv').open('w',newline='',encoding='utf-8') as f:
+    with (ROOT/'Exhibit-07.csv').open('w',newline='',encoding='utf-8') as f:
         out = writer(f,lineterminator='\n')
         out.writerow('study drug outcome time active_baseline placebo_baseline input_type active_input placebo_input reported_model_advantage_pts active_improvement_pts placebo_improvement_pts active_pct placebo_pct gap_pp gap_pts_as_pct_active_baseline model_advantage_pct_active_baseline scale_min scale_max net_points net_pct_scale_range'.split())
         for row,calc in zip(DATA,results):
@@ -50,7 +50,7 @@ def draw(results):
         svg.append(f'<text font-family="sans-serif" x="{x}" y="{y}" font-size="{size}" fill="{c}" text-anchor="{align}" font-weight="{weight}">{escape(s)}</text>')
     def line(x,y,x2,y2,c=rule,w=1):
         svg.append(f'<path d="M{x} {y} L{x2} {y2}" stroke="{c}" stroke-width="{w}" fill="none"/>')
-    text(36,39,'EXHIBIT  5      /      PRAX      •      ESSENTIAL TREMOR',17,red,True)
+    text(36,39,'EXHIBIT  7      /      PRAX      •      ESSENTIAL TREMOR',17,red,True)
     text(36,92,'How much did scores improve over placebo?',42,ink,True)
     text(36,130,'In Essential3, the mADL11 gap narrowed between Week 8 and Week 12 under both calculations.',22,muted)
     line(36,156,1164,156)
@@ -93,7 +93,7 @@ def draw(results):
     text(36,725,'Week 12 averages Days 77 and 84. A separate disability measure for propranolol did not reach significance (p = 0.11).',17,muted)
     text(36,761,'Sources   Gironell (1999)   /   Gunal (2000)   /   BMJ Clinical Evidence   /   Praxis 8-K and MDS 2026   /   NCT06087276',16,muted)
     svg.append('</g></svg>')
-    (ROOT/'Exhibit-05.svg').write_text('\n'.join(svg)+'\n',encoding='utf-8')
+    (ROOT/'Exhibit-07.svg').write_text('\n'.join(svg)+'\n',encoding='utf-8')
 
 if __name__ == '__main__':
     values = list(map(rates,DATA))
@@ -105,5 +105,5 @@ if __name__ == '__main__':
     draw(values)
     if '--png' in sys.argv:
         import fitz  # optional PyMuPDF
-        with fitz.open(str(ROOT/'Exhibit-05.svg')) as doc:
-            doc[0].get_pixmap(matrix=fitz.Matrix(2,2)).save(str(ROOT/'Exhibit-05.png'))
+        with fitz.open(str(ROOT/'Exhibit-07.svg')) as doc:
+            doc[0].get_pixmap(matrix=fitz.Matrix(2,2)).save(str(ROOT/'Exhibit-07.png'))

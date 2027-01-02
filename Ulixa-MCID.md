@@ -45,7 +45,7 @@ The script uses measured vertical coordinates of the AAN plot at 2048 × 1152 pi
 
 ## Global impressions and first-line positioning (2026-12-31)
 
-[Exhibit 5 and source audit](Ulixa-first-line.md) compare daily function scores from baseline across separate studies. CGI-S remains a distinct outcome.
+[Exhibit 7 and source audit](Ulixa-first-line.md) compare daily function scores from baseline across separate studies. CGI-S remains a distinct outcome.
 
 [Study 1 results](https://www.sec.gov/Archives/edgar/data/1689548/000168954825000100/prax-20251016.htm) and [MDS P649](https://praxismedicines.com/wp-content/uploads/2026/10/P649_Souza_MDS2026_E3-Study-1-Propranolol.pdf) show day 56 CGI-S mean change −0.41 vs −0.12 (difference −0.29, 95% CI −0.46 to −0.12, p=0.0007) and PGI-C scores 3.3 vs 3.9 (difference −0.60, p<0.0001). Severity change and direct ratings of improvement are different constructs. [P643](https://praxismedicines.com/wp-content/uploads/2026/10/P643_Souza_MDS2026_E3-ADL-Domain-Analysis.pdf) reports a 19.4 percentage point advantage in observed CGI-S improvement of at least one category. Avoid inferring individual benefit from mean changes.
 

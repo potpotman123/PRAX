@@ -1,5 +1,7 @@
 # PRAX research checkpoint | December 27, 2026
 
+**[Ten-figure map and build instructions](Exhibits.md)** · Updated January 2, 2027.
+
 **[Start here for the latest Ulixa ET model](Ulixa-current.md)** · [Reproduce patient cohorts and rNPV](ulixa_snapshot.py) · 40% approval, 10.56% WACC.
 
 [US launch WAC evidence and comparable drug prices](Ulixa-launch-WAC.md) · 26 December 2026 · $75,000 annual list price assumption, conditional on launch.

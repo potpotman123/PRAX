@@ -1,8 +1,8 @@
 # Baseline comparisons for essential tremor
 
-[Exhibit 5](Exhibits.md#exhibit-5--how-much-did-scores-improve-over-placebo) · [Editable SVG](Exhibit-05.svg) · [High-resolution PNG](Exhibit-05.png) · [Source inputs and calculations](Exhibit-05.csv) · [Generator](ulixa_firstline.py) · Updated 1 January 2027
+[Exhibit 7](Exhibits.md#figure-7) · [Editable SVG](Exhibit-07.svg) · [High-resolution PNG](Exhibit-07.png) · [Source inputs and calculations](Exhibit-07.csv) · [Generator](ulixa_firstline.py) · Updated 1 January 2027
 
-![Score changes over placebo using two denominators](Exhibit-05.png)
+![Score changes over placebo using two denominators](Exhibit-07.png)
 
 **What I would publish.** In Essential3, the gap between ulixa and placebo in mean improvement relative to baseline narrowed from about 14 percentage points at Week 8 to 8 at Week 12. Two small, shorter crossover trials reported larger numerical gaps on other daily function scales. Essential3 leaves the question of how ulixa compares with first-line drugs unanswered.
 
@@ -41,7 +41,7 @@ Each improvement is 100 × mean point reduction / that treatment's mean starting
 
 ## Why the earlier numbers differ
 
-Dividing each study's published point contrast by the active baseline instead yields 42.1% for propranolol (4.50/10.69) and 13.9% for ulixa at Week 8 (2.57/18.5). The rounded Week 12 gap divided by 18.5 is 8.1%. The primidone table provides no comparable adjusted estimate. Exhibit 5 therefore uses the arm-level calculation throughout. No confidence intervals are inferred from marginal summaries because paired variability and model information are incomplete.
+Dividing each study's published point contrast by the active baseline instead yields 42.1% for propranolol (4.50/10.69) and 13.9% for ulixa at Week 8 (2.57/18.5). The rounded Week 12 gap divided by 18.5 is 8.1%. The primidone table provides no comparable adjusted estimate. Exhibit 7 therefore uses the arm-level calculation throughout. No confidence intervals are inferred from marginal summaries because paired variability and model information are incomplete.
 
 ## Checking the earlier propranolol candidates
 
